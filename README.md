@@ -1,5 +1,5 @@
 # UADF
-![Paper](https://img.shields.io/badge/Paper-IEEE%20GRSL-blue)(https://ieeexplore.ieee.org/document/11816600)
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20GRSL-blue)](https://ieeexplore.ieee.org/document/11816600)
 
 ## 🗺️ Roadmap
 - [ ] Sharing of Model weights for all datasets
